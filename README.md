@@ -33,7 +33,10 @@ Note: You cannot run your game through Steam on Mac due to a bug within the Stea
 2. Download the [latest release](https://github.com/ethangreen-dev/lovely-injector/releases) for Linux. This will be `x86_64-unknown-linux-gnu.tar.gz`.
 3. Open the .tar.gz archive, copy `liblovely.so` and `run_lovely_linux.sh` into the game directory. You can navigate to the game's directory by right-clicking the game in Steam, hovering "Manage", and selecting "Browse local files".
 4. Put one or more mods into the mod directory (NOT the same as the game directory). If you are modding Balatro, this should be `~/.local/share/love/Mods`.
-5. Run the game by executing `./run_lovely_linux.sh` in the terminal within the game directory (you can copy this file into the directory of choice).
+5. Run the game by either:
+    1. Executing `./run_lovely_linux.sh` in the terminal within the game directory (you can copy this file into the directory of choice).
+        1. This option also let's you add the script as a non-steam game so you can have a separate launcher for modded and vanilla. This is especially nice as mods have their entirely own save files (under `/home/username/.local/share/love/Balatro/`)
+    2. Changing the steam launch options to the script path in quotes, followed by %command% e.g. `"/home/username/.steam/steam/steamapps/common/Balatro/run_lovely_linux.sh" %command%`
 
 ## Patches
 
